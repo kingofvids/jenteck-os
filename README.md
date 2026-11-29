@@ -32,7 +32,7 @@ from upstream source tarballs — **no Debian, no Arch, no Ubuntu base**.
 ---
 
 ## Building on a Laptop/Pc running a debian/ubuntu/mint based distro otherwise
-the install commands wont work
+## the install commands wont work
 
 ### 1. Install host packages
 
